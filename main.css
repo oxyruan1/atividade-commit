@@ -1,0 +1,68 @@
+
+
+body {
+    background-image: url(../_imagens/japao.jpg);
+    background-repeat: no-repeat;
+    background-position: fixed;
+    width: 100%;
+    height: 100%;
+}
+
+img {
+    width: 200px;
+    height: 100px;
+}
+
+h1, h3 {
+    text-align: center;
+    color: #F08080;
+}
+fieldset {
+    background-color: #FFFFE0;
+    border-radius: 5px;
+    width: auto;
+}
+table {
+    border: 1px solid black;
+    width: 100%;
+    border-radius: 3px;
+    background: none;
+}
+
+td {
+    width: 300px;
+    height: 30px;
+    text-align: center;
+    background-color: #D3D3D3;
+    
+}
+th {
+    background-color: #800000;
+    color: #FFFFFF;
+}
+
+hr {
+    border: 4px solid #F08080;
+}
+
+#forms {
+    transform: translateY(50px);
+    padding-top: 20px;
+    background-color: #FFFFE0;
+    width: 51%;
+    margin: auto;
+    border: 1px solid black;
+    
+
+}
+input {
+    display: flex;
+    width: 98.5%;
+}
+
+#submit {
+    width: 99.5%;
+    text-align: right;
+    color: red;
+    text-shadow: 2px, 3px, 1px;
+}
